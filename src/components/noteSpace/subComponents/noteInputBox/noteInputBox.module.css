@@ -1,0 +1,85 @@
+.textarea_container{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.textarea{
+    width: 100%;
+    height: 100%;
+    background-color: #ffffff;  
+    border: 1px solid #cccccc;   
+    border-radius: 9px;
+    resize: none;
+    &:focus{
+        outline:none;
+    }
+    font-weight: 400;               
+    font-size: 29.82px;
+    line-height: normal;            
+    letter-spacing: 2%;             
+    /* color: #9a9a9a; */
+    text-align: left;
+    padding: 17px 30px;
+}
+.send_button{
+    position: absolute;
+    right: 23px;
+    bottom: 23px;
+    background-color: inherit;
+    border: 0px;
+}
+.send_button_img{
+    width: 35px;
+    height: 29px;
+    &:hover{
+        transform: scale(1.05);
+    }
+    &:active{
+        transform: scale(0.95);
+    }
+}
+
+@media screen and (max-width:930px){
+    .textarea_container{
+        /* width: 100%;
+        height: 100%;
+        position: relative; */
+    }
+
+    .textarea{
+        /* width: 100%;
+        height: 100%;
+        background-color: #ffffff;   */
+        /* border: 1px solid #cccccc;    */
+        border-radius: 6px;
+        /* resize: none;
+        &:focus{
+            outline:none;
+        } */
+        font-weight: 400;               
+        font-size: 17.71px;
+        line-height: normal;            
+        letter-spacing: 2%;             
+        /* color: #9a9a9a; */
+        /* text-align: left; */
+        padding: 10px 10px;
+    }
+    .send_button{
+        position: absolute;
+        right: 15px;
+        bottom: 15px;
+        background-color: inherit;
+        border: 0px;
+    }
+    .send_button_img{
+        width: 21px;
+        height: 18px;
+        &:hover{
+            transform: scale(1.10);
+        }
+        &:active{
+            transform: scale(0.90);
+        }
+    }
+}

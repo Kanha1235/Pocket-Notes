@@ -1,0 +1,55 @@
+.hero_section{
+    background-color: #dae5f5;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 70%;
+    padding: 20px
+}
+.hero_page_content_wrapper{
+    max-width: 100%;
+}
+.hero_image{
+    max-width: 100%;
+    height: auto;
+}
+.logo_wordmark{
+    margin-top: 12px;
+    font-weight: 700;
+    font-size: 45px;
+    line-height: normal;
+    letter-spacing: 1px;
+    color: #000000;
+}
+.sub_heading1{
+    margin-top: 12px;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 32px;
+    letter-spacing: 0.44px;
+    color: #292929;
+}
+.sub_heading2{
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 32px;
+    letter-spacing: 0.44px;
+    color: #292929;
+}
+.encryption_wrapper{
+    position: absolute;
+    bottom: 26px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.encryption_text{
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 32px;
+    letter-spacing: 0.44px;
+    color: #292929;
+}

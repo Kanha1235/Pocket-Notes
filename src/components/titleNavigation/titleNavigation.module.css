@@ -1,0 +1,109 @@
+.navigation_sidebar{
+    width: 30%;
+    position: relative;
+}
+.heading_container{
+    height: 20%;
+    padding-top:66px;
+}
+.heading{
+    /* margin-top: 66px; */
+    /* margin-bottom: 47px; */
+    text-align: center;
+    font-weight: 500; 
+    font-size: 35px;
+    line-height: normal; 
+    letter-spacing: 0.02em;      
+    color: #000000;                
+}
+.notes_topic_list{
+    overflow-y: auto;
+    height: 80%;
+}
+.create_icon{
+    width: 93px;
+    height: 93px;
+    border-radius: 50%;
+    background-color: #16008B;
+    position: absolute;
+    right: 35px;
+    bottom: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.cross_line_1{
+    position: absolute;
+    width: 39px;
+    height: 6px;
+    background-color: #ffffff;
+}
+
+.cross_line_2{
+    position: absolute;
+    width: 39px;
+    height: 6px;
+    background-color: #ffffff;
+    transform: rotate(90deg);
+}
+
+ 
+ 
+@media screen and (max-width:930px) {
+    .navigation_sidebar{
+        width: 30%;
+        position: relative;
+    }
+    .heading_container{
+        height: 15%;
+        padding-top:50px;
+    }
+    .heading{
+        /* margin-top: 66px; */
+        /* margin-bottom: 47px; */
+        /* text-align: center;
+        font-weight: 500;  */
+        font-size: 31.52px;
+        /* line-height: normal;  */
+        letter-spacing: 2%;      
+        color: #000000;                
+    }
+    .notes_topic_list{
+        /* overflow-y: auto; */
+        height: 85%;
+    }
+    .create_icon{
+        width: 75px;
+        height: 75px;
+        /* border-radius: 50%; */
+        /* background-color: #16008B;
+        position: absolute; */
+        right: 19px;
+        bottom: 19px;
+        /* display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer; */
+    }
+
+    .cross_line_1{
+        /* position: absolute; */
+        width: 23px;
+        height: 6px;
+        /* background-color: #ffffff; */
+    }
+
+    .cross_line_2{
+        /* position: absolute; */
+        width: 23px;
+        height: 6px;
+        /* background-color: #ffffff;
+        transform: rotate(90deg); */
+    }
+
+    
+}
+
+ 

@@ -1,0 +1,12 @@
+.color_box{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+
+@media screen and (max-width:930px){
+    .color_box{
+        width: 17.67px;
+        height: 17.67px;
+    }
+}

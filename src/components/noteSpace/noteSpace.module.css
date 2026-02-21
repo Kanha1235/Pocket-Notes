@@ -1,0 +1,82 @@
+.noteSpace{
+    width: 70%;
+    /* background-color: #dae5f5; */
+}
+.title_container{
+    display: flex;
+    align-items: center;
+    /* padding-left: 14px; */
+}
+.left_arrow_image{
+    width: 20px;
+    height: auto;
+    /* transform: translate(15px); */
+    position: relative;
+    left: 14px;
+    &:hover{
+        transform: scale(1.15);
+    }
+    &:active{
+        transform: scale(0.95);
+    }
+    z-index: 1;
+}
+.notes_container{
+    height: calc(100vh - 355px);
+    padding: 24px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow-y: auto;
+    background-color:#dae5f5;
+}
+.notes_input_box{
+    height: 255px;
+    padding: 22px 32px;
+    background-color: #001f8b;
+    border-radius: 0 0 0 20px;
+}
+
+@media screen and (max-width:1188px){
+    .noteSpace{
+        width: calc(100vw-356px)
+        /* background-color: #dae5f5; */
+    }
+    /* .notes_container{
+        height: calc(100vh - 219px);
+        padding: 20px 17px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        overflow-y: auto;
+        background-color:#dae5f5;
+    }
+    .notes_input_box{
+        height: 130px;
+        padding: 14px 14px;
+        background-color: #001f8b;
+        border-radius: 0 0 0 0px;
+    } */
+}
+
+@media screen and (max-width:930px){
+    .noteSpace{
+        width: 70%;
+        /* background-color: #dae5f5; */
+    }
+    .notes_container{
+        height: calc(100vh - 219px);
+        padding: 20px 17px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        overflow-y: auto;
+        background-color:#dae5f5;
+    }
+    .notes_input_box{
+        height: 130px;
+        padding: 14px 14px;
+        background-color: #001f8b;
+        border-radius: 0 0 0 0px;
+    }
+}
