@@ -1,16 +1,77 @@
-# React + Vite
+# Pocket Notes &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![View it live](https://img.shields.io/badge/Live-Demo-blue)](https://pocket-notes-phi-six.vercel.app/)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Pocket Notes is a lightweight notes app that lets you create **note groups** (with colors) and add **quick notes** inside each group. Notes are **persisted in localStorage**, so your data stays even after refresh.
 
-Currently, two official plugins are available:
+## Features
+- Create multiple **note groups** with a custom **group name + color**
+- Add notes inside a group with timestamps
+- **Persistent storage** using `localStorage`
+- Form validation with clear error messages (Yup)
+- Smooth UX:
+  - Auto-focus on input
+  - Press **Enter** to send, **Shift + Enter** for a new line
+  - Auto-scroll to latest note
+- Responsive layout:
+  - Mobile-friendly navigation with back behavior
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+- React + Vite
+- React Router DOM
+- Context API (state management)
+- Yup (validation)
+- CSS Modules
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+- Node.js (recommended: v18+)
+- npm / yarn / pnpm
 
-## Expanding the ESLint configuration
+### Installation
+```bash
+git clone <your-repo-url>
+cd pocket-notes
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Run locally
+```bash
+npm run dev
+```
+### Build for production
+```bash
+npm run build
+npm run preview
+```
+## Project Structure (high-level)
+```bash
+src/
+  components/
+    titleNavigation/
+    noteSpace/
+    createNotesGroupModal/
+  context/
+    NotesContextProvider.jsx
+    clickedContext/
+  validations/
+    createGroupSchema.js
+    validateForm.js
+  utilities/
+    formatTimeStamp.js
+    getAbbreviation.js
+```
+
+## How It Works (Data Storage)
+Pocket Notes stores everything in the browser using localStorage under the key: note.
+
+#### Example structure:
+```JSON
+{
+  "notesGroupList": [
+    { "groupName": "Work", "color": "#0047FF" }
+  ],
+  "Work": [
+    { "note": "Finish API tests", "createdAt": 1710000000000 }
+  ]
+}
+```
